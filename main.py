@@ -1,3 +1,5 @@
+"""Entry: a robot vacuum apologizes, then rearranges the furniture anyway."""
+
 import os
 
 ENTRY = (
